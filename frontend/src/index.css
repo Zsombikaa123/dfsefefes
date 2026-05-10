@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: #0F171E;
+  color: #fff;
+  font-family: 'Amazon Ember', system-ui, -apple-system, sans-serif;
+}
+
+/* Hide horizontal scrollbars on movie rows but keep scroll functionality */
+.scroll-row::-webkit-scrollbar {
+  height: 6px;
+}
+.scroll-row::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scroll-row::-webkit-scrollbar-thumb {
+  background: #1A242F;
+  border-radius: 3px;
+}
